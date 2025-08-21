@@ -1,0 +1,15 @@
+[package]
+name = "extmdract"
+description = "一个快速解隐解压的小工具"
+version = "0.1.0"
+rust-version = "1.85"
+edition = "2024"
+readme = "README.md"
+license = "Apache-2.0"
+authors = ["neko <neko@eroneko.eu.org>"]
+homepage = "https://github.com/nek0x1a/extmdract"
+repository = "https://github.com/nek0x1a/extmdract"
+keywords = ["extract", "unzip"]
+categories = ["command-line-utilities"]
+
+[dependencies]
